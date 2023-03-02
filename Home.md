@@ -11,11 +11,36 @@ sudo ./install.sh
 - Create new user account via "Admin Panel"    
 &nbsp;&nbsp;&nbsp;Credentials:   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Username: admin   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Password: admin   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Password: admin    
+![Screenshot 2023-03-02 134945](https://user-images.githubusercontent.com/50925110/222433529-54e1e242-8f3f-40df-b6e6-c2f5ee3ad31b.png) 
 - Log in with your user account
 ## Usage
 - Open port `8080` of the Raspberry Pi on your local network (`http://"YOUR HOSTNAME OR IP ADDRESS":8080`)
-- Log in with your user 
+- Log in with your user account
 ## Dashboard
+This is where you start drawing jobs and monitor their progress.
+
 ## Connection
+Debug information and status logs are accessible here. 
+### Show connection
+This interface indicates whether your connection is running or not.
+### Connection Log
+Through this interface you can view logs, apply filters to logs and send g-code manually.
+![Screenshot 2023-03-02 133505](https://user-images.githubusercontent.com/50925110/222433209-7dc16d49-94bb-4eee-8fab-7d76adc6cc12.png)
+### Connection Stats
+Not implemented
+
+
+
+
+
+
+
 ## Files
+Files that have been uploaded can be viewed here and theoretically recalled (the last part is not implemented yet).
+### Show Uploads
+Not implemented
+### My Uploads
+Here you can view a database of already uploaded files.
+### Teacher Uploads
+Not implemented
