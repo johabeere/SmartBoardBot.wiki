@@ -29,13 +29,6 @@ Through this interface you can view logs, apply filters to logs and send g-code 
 ![Screenshot 2023-03-02 133505](https://user-images.githubusercontent.com/50925110/222433209-7dc16d49-94bb-4eee-8fab-7d76adc6cc12.png)
 ### Connection Stats
 Not implemented
-
-
-
-
-
-
-
 ## Files
 Files that have been uploaded can be viewed here and theoretically recalled (the last part is not implemented yet).
 ### Show Uploads
