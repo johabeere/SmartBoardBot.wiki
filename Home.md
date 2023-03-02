@@ -1,5 +1,6 @@
 # Welcome to the SmartBoardBot wiki!
 ## First installation
+_Please make sure you follow the instructions of mechanics and electronics first._  
 With an up-to-date Raspberry Pi 3B+/4 and a network connection, run the following commands:
 ```
 git clone https://github.com/johabeere/SmartBoardBot
