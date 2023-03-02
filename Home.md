@@ -24,7 +24,7 @@ This is where you start drawing jobs and monitor their progress.
 1. Upload the SVG or JPEG file you want to draw
 2. Enter the X and Y start coordinates
 3. Set pixel scale and select pen
-4. Select new compiler
+4. Select old compiler
 5. Confirm drawing (press "Zeichnen!" button)  
 _The board should now start the drawing process._
 ![Screenshot 2023-03-02 142625](https://user-images.githubusercontent.com/50925110/222441469-0f9a63d3-6292-4dc5-8bfd-fb43ff14784b.png)
